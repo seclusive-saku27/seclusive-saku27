@@ -208,8 +208,7 @@ developer:
 
 <a id="connect"></a>
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:22D3EE,100:10B981&height=70&section=header&text=CONNECT&fontSize=30&fontColor=FFFFFF&fontAlignY=50" width="60%" alt="Connect" />
-  <a href="mailto:rsakshi205@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:rsakshi205@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Connect" /></a>
 </div>
 
 <div align="center">
