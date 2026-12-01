@@ -225,8 +225,6 @@ Open to **technical discussions**, **collaboration**, **open-source contribution
 
 <br/>
 
-<img src="https://img.shields.io/github/last-commit/seclusive-saku27/seclusive-saku27?label=README_UPDATED&style=flat-square&color=22D3EE" alt="README last updated" />
-
 <sub><i>"Quality is not an act, it is a habit." - Built with ❤️ by Sakshi R</i></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,25:F875AA,50:8B5CF6,75:3B82F6,100:22D3EE&height=110&section=footer" width="100%" alt="" />
