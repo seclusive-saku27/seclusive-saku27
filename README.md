@@ -36,7 +36,6 @@ Specializing in the **Python ecosystem**: high-performance APIs with **FastAPI**
 
 </div>
 
-```yaml
 developer:
   name: Sakshi R
   handle: seclusive-saku27
@@ -50,7 +49,7 @@ developer:
   methodology: Agile
   philosophy: "Write code that is as elegant as it is efficient."
   side_skill: Rubik's Cube (2 min)
-```
+
 
 <a id="stack"></a>
 <div align="center">
