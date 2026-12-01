@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://seclusive-saku27.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&duration=2800&pause=700&color=F875AA&center=true&vCenter=true&width=760&height=50&lines=%3E_+System+online.;Full+Stack+Python+Developer;Django+%26+FastAPI+Developer;AI+%2F+ML+Enthusiast;Software+Engineer+%7C+Technology+Learner" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=27&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=850&height=60&lines=Software+Engineer+%7C+Problem+Solver;Python+Full+Stack+Developer;Django+%26+FastAPI+Specialist;Crafting+Scalable+Backend+Systems;Code.+Innovate.+Deploy.+Repeat." alt="Typing SVG" />
 </a>
 
 <p>
