@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:3B82F6,70:8B5CF6,100:22D3EE&height=260&section=header&text=SAKSHI%20R.&fontSize=72&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Python%20Developer%20%C2%B7%20Django%20%26%20FastAPI%20%C2%B7%20AI%2FML&descAlignY=60&descSize=20" width="100%" alt="Sakshi R banner" />
+
 
 <a href="https://seclusive-saku27.github.io">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&duration=2800&pause=700&color=22D3EE&center=true&vCenter=true&width=760&height=50&lines=%3E_+System+online.;Full+Stack+Python+Developer;Django+%26+FastAPI+Developer;AI+%2F+ML+Enthusiast;Software+Engineer+%C2%B7+Technology+Learner" alt="Typing animation" />
