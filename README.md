@@ -198,12 +198,6 @@ developer:
   </tr>
 </table>
 
-<div align="center">
-
-> *"Quality is not an act, it is a habit."*
-> Write code that is as elegant as it is efficient.
-
-</div>
 
 <a id="connect"></a>
 <div align="center">
