@@ -199,11 +199,6 @@ developer:
 </table>
 
 
-<a id="connect"></a>
-<div align="center">
-  <a href="mailto:rsakshi205@gmail.com"><img src="https://img.shields.io/badge/connect?style=for-the-badge&logo=connect&logoColor=white" alt="Connect" /></a>
-</div>
-
 <div align="center">
 
 Open to **technical discussions**, **collaboration**, **open-source contributions** and **project opportunities**.
