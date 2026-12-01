@@ -208,7 +208,7 @@ developer:
 
 <a id="connect"></a>
 <div align="center">
-  <a href="mailto:rsakshi205@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Connect" /></a>
+  <a href="mailto:rsakshi205@gmail.com"><img src="https://img.shields.io/badge/connect?style=for-the-badge&logo=connect&logoColor=white" alt="Connect" /></a>
 </div>
 
 <div align="center">
