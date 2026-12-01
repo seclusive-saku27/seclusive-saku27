@@ -1,45 +1,40 @@
-<!--
-  Profile README for @seclusive-saku27
-  Palette: #0D1117 (base) · #22D3EE (cyan) · #3B82F6 (electric blue) · #8B5CF6 (violet) · #10B981 (emerald)
-  Auto-updating parts: see SETUP_GUIDE.md
--->
-
 <div align="center">
 
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,25:3B82F6,50:8B5CF6,75:F875AA,100:F59E0B&height=260&section=header&text=SAKSHI%20R.&fontSize=72&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Python%20Developer%20%7C%20Django%20%26%20FastAPI%20%7C%20AI%2FML&descAlignY=60&descSize=20" width="100%" alt="Sakshi R banner" />
 
 <a href="https://seclusive-saku27.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&duration=2800&pause=700&color=22D3EE&center=true&vCenter=true&width=760&height=50&lines=%3E_+System+online.;Full+Stack+Python+Developer;Django+%26+FastAPI+Developer;AI+%2F+ML+Enthusiast;Software+Engineer+%C2%B7+Technology+Learner" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&duration=2800&pause=700&color=F875AA&center=true&vCenter=true&width=760&height=50&lines=%3E_+System+online.;Full+Stack+Python+Developer;Django+%26+FastAPI+Developer;AI+%2F+ML+Enthusiast;Software+Engineer+%7C+Technology+Learner" alt="Typing animation" />
 </a>
 
 <p>
-  <img src="https://img.shields.io/badge/STATUS-ACTIVE-10B981?style=for-the-badge&logo=github&labelColor=0D1117" alt="Status active" />
-  <img src="https://komarev.com/ghpvc/?username=seclusive-saku27&label=PROFILE_VIEWS&color=3B82F6&style=for-the-badge&labelColor=0D1117" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/seclusive-saku27?label=NETWORK&style=for-the-badge&color=8B5CF6&labelColor=0D1117" alt="Followers" />
-  <img src="https://img.shields.io/badge/LOCATION-BANGALORE-22D3EE?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0D1117" alt="Location Bangalore" />
+  <img src="https://img.shields.io/badge/STATUS-ACTIVE-10B981?style=for-the-badge&logo=github&logoColor=white" alt="Status active" />
+  <img src="https://komarev.com/ghpvc/?username=seclusive-saku27&label=PROFILE_VIEWS&color=3B82F6&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/seclusive-saku27?label=NETWORK&style=for-the-badge&color=8B5CF6" alt="Followers" />
+  <img src="https://img.shields.io/badge/LOCATION-BANGALORE-F59E0B?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location Bangalore" />
 </p>
 
 <p>
-  <a href="#about"><b>ABOUT</b></a> &nbsp;·&nbsp;
-  <a href="#stack"><b>STACK</b></a> &nbsp;·&nbsp;
-  <a href="#stats"><b>DASHBOARD</b></a> &nbsp;·&nbsp;
-  <a href="#trophies"><b>TROPHIES</b></a> &nbsp;·&nbsp;
-  <a href="#activity"><b>ACTIVITY</b></a> &nbsp;·&nbsp;
-  <a href="#projects"><b>PROJECTS</b></a> &nbsp;·&nbsp;
-  <a href="#journey"><b>JOURNEY</b></a> &nbsp;·&nbsp;
+  <a href="#about"><b>ABOUT</b></a> &nbsp;|&nbsp;
+  <a href="#stack"><b>STACK</b></a> &nbsp;|&nbsp;
+  <a href="#stats"><b>DASHBOARD</b></a> &nbsp;|&nbsp;
+  <a href="#trophies"><b>TROPHIES</b></a> &nbsp;|&nbsp;
+  <a href="#activity"><b>ACTIVITY</b></a> &nbsp;|&nbsp;
+  <a href="#projects"><b>PROJECTS</b></a> &nbsp;|&nbsp;
+  <a href="#journey"><b>JOURNEY</b></a> &nbsp;|&nbsp;
   <a href="#connect"><b>CONNECT</b></a>
 </p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
 </div>
 
-<h2 id="about" align="center">🛰️ &nbsp;ABOUT · SYSTEM PROFILE</h2>
+<a id="about"></a>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:22D3EE,100:3B82F6&height=70&section=header&text=ABOUT&fontSize=30&fontColor=FFFFFF&fontAlignY=50" width="60%" alt="About" />
+</div>
 
 <div align="center">
 
 **Computer Science Engineer** and **Associate Software Engineer** dedicated to crafting robust backends and seamless user experiences.<br/>
-Specializing in the **Python ecosystem** — high-performance APIs with **FastAPI** and complex web architectures with **Django**.
+Specializing in the **Python ecosystem**: high-performance APIs with **FastAPI** and complex web architectures with **Django**.
 
 </div>
 
@@ -47,209 +42,166 @@ Specializing in the **Python ecosystem** — high-performance APIs with **FastAP
 developer:
   name: Sakshi R
   handle: seclusive-saku27
-  role: Computer Science Engineer · Associate Software Engineer
+  role: Computer Science Engineer | Associate Software Engineer
   location: Bangalore
-  specialty: Python ecosystem — Django, DRF, FastAPI
+  specialty: Python ecosystem - Django, DRF, FastAPI
   currently_building:
-    - AI-powered Legal Tech      # Law Edify
-    - Real-time Healthcare Systems  # Emergency Health
+    - AI-powered Legal Tech          # Law Edify
+    - Real-time Healthcare Systems   # Emergency Health
   focus: Backend Scalability
   methodology: Agile
   philosophy: "Write code that is as elegant as it is efficient."
   side_skill: Rubik's Cube (2 min)
 ```
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
-
-<h2 id="stack" align="center">🛡️ &nbsp;TECH STACK · CORE MODULES</h2>
-
+<a id="stack"></a>
 <div align="center">
-<table>
-  <tr>
-    <td align="right"><b>⚙️ Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=22D3EE" alt="Python" />
-      <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=22D3EE" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=22D3EE" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=22D3EE" alt="SQL" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><b>🎨 Frontend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/HTML-0D1117?style=for-the-badge&logo=html5&logoColor=3B82F6" alt="HTML" />
-      <img src="https://img.shields.io/badge/CSS-0D1117?style=for-the-badge&logo=css&logoColor=3B82F6" alt="CSS" />
-      <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=3B82F6" alt="JavaScript" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><b>🧠 Backend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Django-0D1117?style=for-the-badge&logo=django&logoColor=8B5CF6" alt="Django" />
-      <img src="https://img.shields.io/badge/DRF-0D1117?style=for-the-badge&logo=django&logoColor=8B5CF6" alt="Django REST Framework" />
-      <img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=8B5CF6" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=8B5CF6" alt="Node.js" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><b>🗄️ Databases</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=10B981" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Redis-0D1117?style=for-the-badge&logo=redis&logoColor=10B981" alt="Redis" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><b>🤖 AI / ML</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=22D3EE" alt="TensorFlow" />
-      <img src="https://img.shields.io/badge/Hugging_Face-0D1117?style=for-the-badge&logo=huggingface&logoColor=22D3EE" alt="Hugging Face" />
-      <img src="https://img.shields.io/badge/Transformers_(BERT/GPT)-0D1117?style=for-the-badge&logo=huggingface&logoColor=22D3EE" alt="Transformers" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><b>🚢 DevOps · Cloud</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=3B82F6" alt="Docker" />
-      <img src="https://img.shields.io/badge/AWS-0D1117?style=for-the-badge&logo=amazonwebservices&logoColor=3B82F6" alt="AWS" />
-      <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=3B82F6" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=3B82F6" alt="GitHub" />
-    </td>
-  </tr>
-</table>
-</div>
-
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
-
-<h2 id="stats" align="center">📊 &nbsp;ANALYTICS DASHBOARD</h2>
-
-<div align="center">
-  <img height="195" src="https://github-readme-stats.vercel.app/api?username=seclusive-saku27&show_icons=true&include_all_commits=true&hide_border=false&border_color=1E3A5F&border_radius=12&bg_color=0D1117&title_color=22D3EE&icon_color=8B5CF6&text_color=C9D1D9&ring_color=10B981&custom_title=GitHub%20Stats" alt="GitHub stats" />
-  <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seclusive-saku27&layout=compact&langs_count=8&hide_border=false&border_color=1E3A5F&border_radius=12&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&custom_title=Language%20Breakdown" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=seclusive-saku27&theme=dark&hide_border=false&border_radius=12&background=0D1117&stroke=1E3A5F&ring=22D3EE&fire=8B5CF6&currStreakNum=FFFFFF&currStreakLabel=10B981&sideNums=FFFFFF&sideLabels=C9D1D9&dates=94A3B8" alt="Contribution streak" />
-</div>
-
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
-
-<h2 id="trophies" align="center">🏆 &nbsp;TROPHY ROOM</h2>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=seclusive-saku27&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6&row=2" alt="GitHub trophies" />
-  <br/>
-  <sub>Generated live by github-profile-trophy from real GitHub data — nothing here is hand-made.</sub>
-</div>
-
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
-
-<h2 id="activity" align="center">📡 &nbsp;ACTIVITY · CONSISTENCY TRACKER</h2>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=seclusive-saku27&bg_color=0D1117&color=22D3EE&line=8B5CF6&point=FFFFFF&area=true&area_color=3B82F6&hide_border=true&title_color=22D3EE&custom_title=Contribution%20Activity%20%C2%B7%20Last%2031%20Days" width="100%" alt="Contribution activity graph" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:8B5CF6,100:F875AA&height=70&section=header&text=TECH%20STACK&fontSize=30&fontColor=FFFFFF&fontAlignY=50" width="60%" alt="Tech stack" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,django,fastapi,nodejs,postgres,redis,tensorflow,docker,aws,git,github&perline=8" alt="Skill icons" />
 </div>
 
 <br/>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/seclusive-saku27/seclusive-saku27/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/seclusive-saku27/seclusive-saku27/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/seclusive-saku27/seclusive-saku27/output/github-snake-dark.svg" width="100%" />
-  </picture>
+
+**Languages**<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+
+**Frontend**<br/>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+
+**Backend**<br/>
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+<img src="https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+
+**Databases**<br/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+
+**AI / ML**<br/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/Transformers-8B5CF6?style=for-the-badge&logo=huggingface&logoColor=white" alt="Transformers" />
+
+**DevOps and Cloud**<br/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+
 </div>
 
-<!--
-  OPTIONAL — Metrics isocalendar (needs the METRICS_TOKEN secret + metrics.yml; see SETUP_GUIDE.md).
-  After the first successful run, remove the comment markers around the block below.
-
+<a id="stats"></a>
 <div align="center">
-  <img src="./github-metrics.svg" width="100%" alt="GitHub metrics" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:10B981,100:22D3EE&height=70&section=header&text=DASHBOARD&fontSize=30&fontColor=FFFFFF&fontAlignY=50" width="60%" alt="Dashboard" />
+  <br/><br/>
+  <img height="195" src="https://github-readme-stats.vercel.app/api?username=seclusive-saku27&show_icons=true&include_all_commits=true&border_color=8B5CF6&border_radius=12&bg_color=0D1117&title_color=F875AA&icon_color=22D3EE&text_color=E5E7EB&ring_color=F59E0B&custom_title=GitHub%20Stats" alt="GitHub stats" />
+  <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seclusive-saku27&layout=compact&langs_count=8&border_color=22D3EE&border_radius=12&bg_color=0D1117&title_color=F59E0B&text_color=E5E7EB&custom_title=Language%20Breakdown" alt="Top languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=seclusive-saku27&theme=dark&border_radius=12&background=0D1117&stroke=3B82F6&ring=F59E0B&fire=F875AA&currStreakNum=22D3EE&currStreakLabel=10B981&sideNums=8B5CF6&sideLabels=E5E7EB&dates=94A3B8" alt="Contribution streak" />
+  <br/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=seclusive-saku27&theme=tokyonight" alt="Profile details" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=seclusive-saku27&theme=tokyonight" alt="Repos per language" />
+  <br/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=seclusive-saku27&theme=tokyonight" alt="Most commit language" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=seclusive-saku27&theme=tokyonight&utcOffset=5.5" alt="Productive time (IST)" />
 </div>
--->
 
-<h3 align="center">⚡ Recent Activity</h3>
+<a id="trophies"></a>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:F59E0B,100:F875AA&height=70&section=header&text=TROPHY%20ROOM&fontSize=30&fontColor=FFFFFF&fontAlignY=50" width="60%" alt="Trophy room" />
+  <br/><br/>
+  <img src="https://github-profile-trophy.vercel.app/?username=seclusive-saku27&theme=radical&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6&row=2" alt="GitHub trophies" />
+</div>
 
-<!--START_SECTION:activity-->
-_Live feed appears here after the "Update README activity" workflow runs (every 6 hours)._
-<!--END_SECTION:activity-->
+<a id="activity"></a>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:3B82F6,100:8B5CF6&height=70&section=header&text=ACTIVITY&fontSize=30&fontColor=FFFFFF&fontAlignY=50" width="60%" alt="Activity" />
+  <br/><br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=seclusive-saku27&bg_color=0D1117&color=F875AA&line=22D3EE&point=FFFFFF&area=true&area_color=8B5CF6&hide_border=true&title_color=F59E0B&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph" />
+  <br/><br/>
+  <img src="https://ghchart.rshah.org/10B981/seclusive-saku27" width="100%" alt="Contribution calendar" />
+</div>
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
-
-<h2 id="projects" align="center">🚀 &nbsp;FEATURED DEPLOYMENTS</h2>
+<a id="projects"></a>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:F875AA,100:8B5CF6&height=70&section=header&text=FEATURED%20PROJECTS&fontSize=30&fontColor=FFFFFF&fontAlignY=50" width="60%" alt="Featured projects" />
+</div>
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>⚖️ LAW EDIFY</h3>
-      <img src="https://img.shields.io/badge/CATEGORY-AI_%C2%B7_NLP_%C2%B7_Legal_Tech-8B5CF6?style=flat-square&labelColor=0D1117" alt="Category" />
-      <img src="https://img.shields.io/badge/STATUS-ACTIVE_BUILD-10B981?style=flat-square&labelColor=0D1117" alt="Status" />
+      <img src="https://img.shields.io/badge/AI_NLP_Legal_Tech-8B5CF6?style=flat-square" alt="Category" />
+      <img src="https://img.shields.io/badge/STATUS-ACTIVE_BUILD-10B981?style=flat-square" alt="Status" />
       <p>Legal NLP platform for document summarization and precedent analysis using BERT/GPT models.</p>
-      <img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=22D3EE" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=22D3EE" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Transformers-0D1117?style=flat-square&logo=huggingface&logoColor=22D3EE" alt="Transformers" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers" />
       <br/><br/>
       <a href="https://github.com/seclusive-saku27/law-edify"><img src="https://img.shields.io/badge/VIEW_REPO-22D3EE?style=for-the-badge&logo=github&logoColor=0D1117" alt="View Law Edify repository" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>🏥 EMERGENCY HEALTH</h3>
-      <img src="https://img.shields.io/badge/CATEGORY-REAL--TIME_%C2%B7_HEALTHCARE-3B82F6?style=flat-square&labelColor=0D1117" alt="Category" />
-      <img src="https://img.shields.io/badge/STATUS-ACTIVE_BUILD-10B981?style=flat-square&labelColor=0D1117" alt="Status" />
+      <img src="https://img.shields.io/badge/REAL--TIME_HEALTHCARE-3B82F6?style=flat-square" alt="Category" />
+      <img src="https://img.shields.io/badge/STATUS-ACTIVE_BUILD-10B981?style=flat-square" alt="Status" />
       <p>Real-time ambulance response system with live tracking and coordination.</p>
-      <img src="https://img.shields.io/badge/Django-0D1117?style=flat-square&logo=django&logoColor=22D3EE" alt="Django" />
-      <img src="https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=22D3EE" alt="Redis" />
-      <img src="https://img.shields.io/badge/Geolocation-0D1117?style=flat-square&logo=googlemaps&logoColor=22D3EE" alt="Geolocation" />
+      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+      <img src="https://img.shields.io/badge/Geolocation-F59E0B?style=flat-square&logo=googlemaps&logoColor=white" alt="Geolocation" />
       <br/><br/>
-      <!-- TODO: add your repo URL here, e.g.
-      <a href="https://github.com/seclusive-saku27/YOUR-REPO"><img src="https://img.shields.io/badge/VIEW_REPO-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="View repository" /></a>
+      <!-- TODO: add your repo URL, then uncomment:
+      <a href="https://github.com/seclusive-saku27/YOUR-REPO"><img src="https://img.shields.io/badge/VIEW_REPO-F875AA?style=for-the-badge&logo=github&logoColor=white" alt="View repository" /></a>
       -->
-      <img src="https://img.shields.io/badge/REPOSITORY-LINK_COMING_SOON-1E3A5F?style=for-the-badge&labelColor=0D1117" alt="Repository link coming soon" />
+      <img src="https://img.shields.io/badge/REPO-LINK_COMING_SOON-F875AA?style=for-the-badge" alt="Repository link coming soon" />
     </td>
   </tr>
 </table>
 
-<h3 align="center">📌 Pinned Repositories</h3>
-
 <div align="center">
-  <a href="https://github.com/seclusive-saku27/law-edify"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=seclusive-saku27&repo=law-edify&hide_border=false&border_color=1E3A5F&border_radius=12&bg_color=0D1117&title_color=22D3EE&icon_color=8B5CF6&text_color=C9D1D9" alt="law-edify" /></a>
-  <a href="https://github.com/seclusive-saku27/law-gpt"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=seclusive-saku27&repo=law-gpt&hide_border=false&border_color=1E3A5F&border_radius=12&bg_color=0D1117&title_color=22D3EE&icon_color=8B5CF6&text_color=C9D1D9" alt="law-gpt" /></a>
-  <a href="https://github.com/seclusive-saku27/wheel-of-us"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=seclusive-saku27&repo=wheel-of-us&hide_border=false&border_color=1E3A5F&border_radius=12&bg_color=0D1117&title_color=22D3EE&icon_color=8B5CF6&text_color=C9D1D9" alt="wheel-of-us" /></a>
-  <a href="https://github.com/seclusive-saku27/tree"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=seclusive-saku27&repo=tree&hide_border=false&border_color=1E3A5F&border_radius=12&bg_color=0D1117&title_color=22D3EE&icon_color=8B5CF6&text_color=C9D1D9" alt="tree" /></a>
-  <a href="https://github.com/seclusive-saku27/animations"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=seclusive-saku27&repo=animations&hide_border=false&border_color=1E3A5F&border_radius=12&bg_color=0D1117&title_color=22D3EE&icon_color=8B5CF6&text_color=C9D1D9" alt="animations" /></a>
-  <a href="https://github.com/seclusive-saku27/birthday-wishes"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=seclusive-saku27&repo=birthday-wishes&hide_border=false&border_color=1E3A5F&border_radius=12&bg_color=0D1117&title_color=22D3EE&icon_color=8B5CF6&text_color=C9D1D9" alt="birthday-wishes" /></a>
+
+**Pinned repositories**
+
+<a href="https://github.com/seclusive-saku27/law-edify"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=seclusive-saku27&repo=law-edify&border_color=22D3EE&border_radius=12&bg_color=0D1117&title_color=F875AA&icon_color=F59E0B&text_color=E5E7EB" alt="law-edify" /></a>
+<a href="https://github.com/seclusive-saku27/law-gpt"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=seclusive-saku27&repo=law-gpt&border_color=8B5CF6&border_radius=12&bg_color=0D1117&title_color=22D3EE&icon_color=F59E0B&text_color=E5E7EB" alt="law-gpt" /></a>
+<a href="https://github.com/seclusive-saku27/wheel-of-us"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=seclusive-saku27&repo=wheel-of-us&border_color=10B981&border_radius=12&bg_color=0D1117&title_color=F59E0B&icon_color=F875AA&text_color=E5E7EB" alt="wheel-of-us" /></a>
+<a href="https://github.com/seclusive-saku27/tree"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=seclusive-saku27&repo=tree&border_color=F59E0B&border_radius=12&bg_color=0D1117&title_color=10B981&icon_color=22D3EE&text_color=E5E7EB" alt="tree" /></a>
+<a href="https://github.com/seclusive-saku27/animations"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=seclusive-saku27&repo=animations&border_color=F875AA&border_radius=12&bg_color=0D1117&title_color=8B5CF6&icon_color=10B981&text_color=E5E7EB" alt="animations" /></a>
+<a href="https://github.com/seclusive-saku27/birthday-wishes"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=seclusive-saku27&repo=birthday-wishes&border_color=3B82F6&border_radius=12&bg_color=0D1117&title_color=F875AA&icon_color=22D3EE&text_color=E5E7EB" alt="birthday-wishes" /></a>
+
+<sub>
+  <a href="https://github.com/seclusive-saku27/law-edify">law-edify</a> ·
+  <a href="https://github.com/seclusive-saku27/law-gpt">law-gpt</a> ·
+  <a href="https://github.com/seclusive-saku27/wheel-of-us">wheel-of-us</a> ·
+  <a href="https://github.com/seclusive-saku27/tree">tree</a> ·
+  <a href="https://github.com/seclusive-saku27/animations">animations</a> ·
+  <a href="https://github.com/seclusive-saku27/birthday-wishes">birthday-wishes</a>
+</sub>
+
 </div>
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
-
-<h2 id="journey" align="center">🧭 &nbsp;DEVELOPER JOURNEY</h2>
+<a id="journey"></a>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:10B981,100:F59E0B&height=70&section=header&text=JOURNEY&fontSize=30&fontColor=FFFFFF&fontAlignY=50" width="60%" alt="Journey" />
+</div>
 
 <div align="center">
 <table>
-  <tr>
-    <th>Phase</th>
-    <th>Focus</th>
-  </tr>
-  <tr>
-    <td>🎓 <b>Foundation</b></td>
-    <td>Computer Science Engineering</td>
-  </tr>
-  <tr>
-    <td>💼 <b>Profession</b></td>
-    <td>Associate Software Engineer — robust backends and seamless user experiences</td>
-  </tr>
-  <tr>
-    <td>🐍 <b>Specialty</b></td>
-    <td>Python ecosystem — Django &amp; DRF for web architectures, FastAPI for high-performance APIs</td>
-  </tr>
-  <tr>
-    <td>🔭 <b>Now</b></td>
-    <td>AI-powered Legal Tech (<b>Law Edify</b>) · Real-time Healthcare Systems (<b>Emergency Health</b>)</td>
-  </tr>
+  <tr><th>Phase</th><th>Focus</th></tr>
+  <tr><td>🎓 <b>Foundation</b></td><td>Computer Science Engineering</td></tr>
+  <tr><td>💼 <b>Profession</b></td><td>Associate Software Engineer: robust backends and seamless user experiences</td></tr>
+  <tr><td>🐍 <b>Specialty</b></td><td>Python ecosystem: Django &amp; DRF for web architectures, FastAPI for high-performance APIs</td></tr>
+  <tr><td>🔭 <b>Now</b></td><td>AI-powered Legal Tech (<b>Law Edify</b>) and Real-time Healthcare Systems (<b>Emergency Health</b>)</td></tr>
 </table>
-<!-- TODO (optional): add years/dates, certifications, roadmap and future goals here — only what you can verify. -->
 </div>
-
-<br/>
 
 <table>
   <tr>
@@ -280,29 +232,30 @@ _Live feed appears here after the "Update README activity" workflow runs (every 
 
 </div>
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
-
-<h2 id="connect" align="center">🤝 &nbsp;CONNECT · OPEN CHANNELS</h2>
+<a id="connect"></a>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:22D3EE,100:10B981&height=70&section=header&text=CONNECT&fontSize=30&fontColor=FFFFFF&fontAlignY=50" width="60%" alt="Connect" />
+</div>
 
 <div align="center">
 
 Open to **technical discussions**, **collaboration**, **open-source contributions** and **project opportunities**.
 
-<a href="https://www.linkedin.com/in/sakshi-r-906ab1235/"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=3B82F6" alt="LinkedIn" /></a>
-<a href="https://github.com/seclusive-saku27"><img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub" /></a>
-<a href="https://seclusive-saku27.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=githubpages&logoColor=8B5CF6" alt="Portfolio" /></a>
-<a href="mailto:rsakshi205@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/sakshi-r-906ab1235/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/seclusive-saku27"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://seclusive-saku27.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:rsakshi205@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <br/>
-<a href="https://youtube.com/@sakshirudraiah590"><img src="https://img.shields.io/badge/YOUTUBE-0D1117?style=for-the-badge&logo=youtube&logoColor=22D3EE" alt="YouTube" /></a>
-<a href="https://x.com/SakshiR471602"><img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=3B82F6" alt="X" /></a>
-<a href="https://www.instagram.com/__seclusive__"><img src="https://img.shields.io/badge/INSTAGRAM-0D1117?style=for-the-badge&logo=instagram&logoColor=8B5CF6" alt="Instagram" /></a>
+<a href="https://youtube.com/@sakshirudraiah590"><img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://x.com/SakshiR471602"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.instagram.com/__seclusive__"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 <br/>
 
-<img src="https://img.shields.io/github/last-commit/seclusive-saku27/seclusive-saku27?label=README_UPDATED&style=flat-square&color=22D3EE&labelColor=0D1117" alt="README last updated" />
+<img src="https://img.shields.io/github/last-commit/seclusive-saku27/seclusive-saku27?label=README_UPDATED&style=flat-square&color=22D3EE" alt="README last updated" />
 
-<sub><i>"Quality is not an act, it is a habit." — Built with ❤️ by Sakshi R</i></sub>
+<sub><i>"Quality is not an act, it is a habit." - Built with ❤️ by Sakshi R</i></sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,35:8B5CF6,70:3B82F6,100:0D1117&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,25:F875AA,50:8B5CF6,75:3B82F6,100:22D3EE&height=110&section=footer" width="100%" alt="" />
 
 </div>
